@@ -37,3 +37,9 @@ Change one thing at a time and look at the result before the next. Expect a few 
 [MIT](LICENSE). Use it in personal or paid projects and keep the licence notice. The AIUNIQreate name and logo are not included.
 
 Made with Claude by [@aiuniqreate](https://instagram.com/aiuniqreate). Want 630 more styles? See Peter Gostev's [C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles), a separate project.
+
+⭐ **Star this repo** to keep it, and [**follow @aiuniqreate**](https://github.com/aiuniqreate) to get the next one.
+
+More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally)
+
+Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/#brief)
