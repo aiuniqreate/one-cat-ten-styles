@@ -32,6 +32,16 @@ Change one thing at a time and look at the result before the next. Expect a few 
 - It has no images, 3D models or libraries. The cat is maths inside one shader, which is why it all fits in one small file.
 - It draws the picture live. It does not export a video. Record your screen, or ask Claude to add an export.
 
+## Used it? Give credit
+
+Post what you made and tag [@aiuniqreate](https://instagram.com/aiuniqreate). I love seeing them. Please add this line to your post or project:
+
+```
+Made with One Cat, Ten Styles by AIUNIQreate: https://github.com/aiuniqreate/one-cat-ten-styles
+```
+
+If you copy the code or models, the licence says you must keep the AIUNIQreate copyright notice. The AIUNIQreate name and logo are not free to use as your own.
+
 ## Licence
 
 [MIT](LICENSE). Use it in personal or paid projects and keep the licence notice. The AIUNIQreate name and logo are not included.
@@ -40,6 +50,6 @@ Made with Claude by [@aiuniqreate](https://instagram.com/aiuniqreate). Want 630 
 
 ⭐ **Star this repo** to keep it, and [**follow @aiuniqreate**](https://github.com/aiuniqreate) to get the next one.
 
-More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally)
+More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally) · [Neon Bike Ride](https://github.com/aiuniqreate/neon-bike-ride) · [Make 3D look real](https://github.com/aiuniqreate/make-3d-look-real)
 
 Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/#brief)
