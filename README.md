@@ -52,4 +52,4 @@ Made with Claude by [@aiuniqreate](https://instagram.com/aiuniqreate). Want 630 
 
 More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally) · [Neon Bike Ride](https://github.com/aiuniqreate/neon-bike-ride) · [Make 3D look real](https://github.com/aiuniqreate/make-3d-look-real)
 
-Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/#brief)
+Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/)
